@@ -19,14 +19,13 @@
             "pages": [
               "index",
               "quickstart",
-              "plans-and-credits"
+              "plans-and-tokens"
             ]
           },
           {
             "group": "Mira Core",
             "pages": [
               "core/agentic-infrastructure",
-              "core/private-mode",
               "core/memory"
             ]
           }
@@ -53,8 +52,7 @@
             "group": "Productivity",
             "pages": [
               "features/reminders",
-              "features/mira-daily",
-              "features/anonymous-questions"
+              "features/mira-daily"
             ]
           }
         ]
@@ -66,7 +64,6 @@
             "group": "Groups",
             "pages": [
               "group-chats/overview",
-              "group-chats/moderation",
               "group-chats/topics"
             ]
           }
@@ -132,17 +129,6 @@
             "group": "Walt",
             "pages": [
               "trading/walt"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API Reference",
-        "groups": [
-          {
-            "group": "API",
-            "pages": [
-              "api-reference/overview"
             ]
           }
         ]
