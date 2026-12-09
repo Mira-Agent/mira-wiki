@@ -125,10 +125,10 @@
         ]
       },
       {
-        "tab": "Agentic Wallet",
+        "tab": "Trading",
         "groups": [
           {
-            "group": "Wallet",
+            "group": "Walt",
             "pages": [
               "wallet/overview"
             ]
