@@ -1,0 +1,51 @@
+---
+title: "Connect MCP servers to Mira"
+sidebarTitle: "MCP servers"
+description: "Connect an MCP server to give Mira new tools, such as Canva, Todoist or CoinGecko. See the verified servers, the commands and the limits."
+keywords: ["MCP", "Model Context Protocol", "MCP server", "Canva", "Todoist", "CoinGecko", "tools"]
+---
+
+Last updated: December 9, 2026
+
+An MCP server is a service that gives an AI assistant new tools. Connect one to Mira, and she can use its tools in your chat.
+
+<Info>
+Connecting MCP servers needs Mira Pro. It works in your private chat with Mira.
+</Info>
+
+## Connect a server
+
+Ask Mira by name: "Connect Canva". Or send the server address:
+
+```text
+/mcp add https://example.com/mcp
+```
+
+Mira shows a card with the address. If the server asks you to sign in, Mira shows an **Authorize** button. If it needs an API key, add it after the address: `/mcp add https://example.com/mcp YOUR_KEY`.
+
+Only connect servers you trust. For a server we haven't checked, Mira shows a warning first.
+
+## Verified servers
+
+These servers are checked by us and connect by name, without a warning:
+
+Airtable, Asana, Atlassian, Canva, Cloudflare Docs, CoinGecko, Context7, DeepWiki, Exa Search, Hugging Face, Kiwi.com, Linear, Microsoft Learn, Notion, Sentry, Stripe, Todoist, VkusVill.
+
+For Gmail, Slack and other apps from [Connect apps](/tools/overview), use the regular connection instead.
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `/mcp add <address>` | Connect a server |
+| `/mcp list` | Show your servers |
+| `/mcp remove <name>` | Remove a server |
+| `/mcp refresh <name>` | Reload the server's tools |
+| `/mcp auth <name>` | Sign in to the server again |
+
+## Limits
+
+- Up to 5 servers.
+- Up to 25 tools from each server.
+- Only `https` addresses.
+- If a server changes its tools, Mira turns it off until you connect it again.

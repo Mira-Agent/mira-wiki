@@ -23,10 +23,15 @@
             ]
           },
           {
-            "group": "Mira Core",
+            "group": "Your data",
             "pages": [
-              "core/agentic-infrastructure",
               "core/memory"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq"
             ]
           }
         ]
@@ -41,7 +46,7 @@
             ]
           },
           {
-            "group": "Content Generation",
+            "group": "Create",
             "pages": [
               "features/images",
               "features/video",
@@ -52,7 +57,8 @@
             "group": "Productivity",
             "pages": [
               "features/reminders",
-              "features/mira-daily"
+              "features/mira-daily",
+              "features/secretary"
             ]
           }
         ]
@@ -76,48 +82,31 @@
             "group": "Skills",
             "pages": [
               "skills/overview",
-              "skills/creating-skills",
               "skills/sharing-skills"
             ]
           }
         ]
       },
       {
-        "tab": "Tools",
+        "tab": "Apps",
         "groups": [
           {
             "group": "Integrations",
             "pages": [
               "tools/overview",
-              "tools/gmail",
-              "tools/google-calendar",
-              "tools/notion",
-              "tools/github",
-              "tools/linear",
-              "tools/figma",
-              "tools/canva",
-              "tools/slack",
-              "tools/linkedin"
+              "tools/automations",
+              "tools/mcp-servers"
             ]
           }
         ]
       },
       {
-        "tab": "Use Cases",
+        "tab": "Ideas",
         "groups": [
           {
-            "group": "By Role",
+            "group": "Ideas",
             "pages": [
-              "use-cases/for-pms",
-              "use-cases/for-developers",
-              "use-cases/for-creators",
-              "use-cases/for-designers"
-            ]
-          },
-          {
-            "group": "Tips",
-            "pages": [
-              "use-cases/life-hacks"
+              "use-cases/ideas"
             ]
           }
         ]
@@ -170,5 +159,127 @@
     "socials": {
       "github": "https://github.com/Mira-Agent/mira-wiki"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/core/private-mode",
+      "destination": "/core/memory"
+    },
+    {
+      "source": "/core/social-memory",
+      "destination": "/core/memory"
+    },
+    {
+      "source": "/features/memory",
+      "destination": "/core/memory"
+    },
+    {
+      "source": "/core/agentic-infrastructure",
+      "destination": "/"
+    },
+    {
+      "source": "/product/features",
+      "destination": "/"
+    },
+    {
+      "source": "/product/for-who",
+      "destination": "/"
+    },
+    {
+      "source": "/features/anonymous-questions",
+      "destination": "/"
+    },
+    {
+      "source": "/features/chat",
+      "destination": "/features/chat-and-voice"
+    },
+    {
+      "source": "/features/voice",
+      "destination": "/features/chat-and-voice"
+    },
+    {
+      "source": "/features/integrations",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/features/wallet",
+      "destination": "/trading/walt"
+    },
+    {
+      "source": "/wallet/overview",
+      "destination": "/trading/walt"
+    },
+    {
+      "source": "/group-chats/moderation",
+      "destination": "/group-chats/overview"
+    },
+    {
+      "source": "/skills/creating-skills",
+      "destination": "/skills/overview"
+    },
+    {
+      "source": "/api-reference/overview",
+      "destination": "/"
+    },
+    {
+      "source": "/tools/gmail",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/google-calendar",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/notion",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/github",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/linear",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/figma",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/canva",
+      "destination": "/tools/mcp-servers"
+    },
+    {
+      "source": "/tools/slack",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/linkedin",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/use-cases/for-pms",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/use-cases/for-developers",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/use-cases/for-creators",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/use-cases/for-designers",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/use-cases/life-hacks",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/plans-and-credits",
+      "destination": "/plans-and-tokens"
+    }
+  ]
 }
