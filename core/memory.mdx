@@ -1,85 +1,54 @@
 ---
-title: "Memory"
-description: "How Mira remembers everything about you — with strict privacy boundaries between personal and group contexts"
+title: "What Mira remembers about you"
+sidebarTitle: "Memory and privacy"
+description: "What Mira keeps in memory, which details other people can see in group chats, and how to change or delete what Mira knows about you."
+keywords:
+  - "memory"
+  - "privacy"
+  - "forget"
+  - "delete data"
+  - "group chats"
+  - "public facts"
+  - "private facts"
 ---
 
-# Memory
+Last updated: December 9, 2026
 
-Mira operates **within real conversations** — across personal and group chats — retaining contextual and structured memory over time. This is Mira's core defensive advantage: a **social memory layer** built inside Telegram's existing social graph.
+Mira remembers what you tell her, so you don't have to repeat yourself. This page explains what she keeps, what other people can see in group chats, and how to change or delete it.
 
-## How Memory Works
+## What Mira keeps
 
-Mira builds memory on three levels:
+**Your profile.** Your name, timezone, language, location, job, interests, how you like her to talk to you and your favourite emoji, if you've shared them.
 
-### 1. Personal Memory (Private)
+**Facts.** Things you tell her: "I'm vegetarian", "my daughter's birthday is in May", "I prefer short answers".
 
-Everything you share in 1-on-1 chats with Mira stays **strictly private**. Mira remembers:
+**Chat history.** Mira keeps your conversation with her. Deleting the chat in Telegram doesn't delete it from Mira, and Mira has no incognito mode.
 
-- **Profile**: name, location, occupation, timezone, language
-- **Preferences**: communication style, topics of interest, answer format
-- **Facts**: anything you share — "I'm launching a startup", "I prefer bullet points"
-- **Context**: ongoing projects, recurring tasks, past decisions
+## Public and private details
 
-Personal memory persists across conversations and improves over time. **No one else — not group members, not other users — can ever access your private memory.**
+Every detail Mira knows about you is either public or private.
 
-### 2. Group Memory (Shared)
+Public by default: your name, timezone, communication style, personality and favourite emoji. Everything else is private by default, including your age, location, job and interests.
 
-In group chats, Mira retains **shared context**:
+What you tell Mira in your private chat is private, unless you say it can be public. You can change this for any detail. For example: "you can mention my job in groups" or "keep my city private".
 
-- Summarizes long discussions on demand
-- Remembers decisions made by the group
-- Surfaces missed updates across chats and channels
-- Participates like a digital teammate — aware of who said what
+## Memory in group chats
 
-Group memory is scoped to the group. **Mira never leaks private memory into group chats** — your personal context, preferences, and facts stay invisible to other members.
+When you write in a group where Mira is a member, she sees your public details. She doesn't bring your private details into the group.
 
-### 3. Amortized Memory
+What Mira learns about you in a group is saved to your memory as a public detail. If you mention your new job in a group, Mira can use it later in your private chat and in other groups.
 
-Mira uses **amortization** to manage memory efficiently:
+When Mira summarises a group conversation, the summary says who said what.
 
-- Older conversations are compressed into summaries, preserving key facts without storing every word
-- Active topics and recent context are kept in full detail
-- This means Mira remembers what matters, without requiring infinite storage — and without degrading response quality over time
+In a group you can only ask Mira to forget your own details. A group admin can send `/reset_group` to clear the group's history and notes. It doesn't touch anyone's personal memory.
 
-Amortization ensures Mira stays **fast, relevant, and privacy-respecting** even after thousands of conversations.
+## Change or delete what Mira knows
 
-## Privacy Architecture
+- **Forget one thing.** Write "forget that I live in Berlin". Mira deletes it right away.
+- **Make something public or private.** Write "make my job private".
+- **See what Mira remembers.** Ask "what do you remember about me?". This works on Mira Pro.
+- **Delete everything.** There's no button for a full reset. Write to support at [@mira_support_team](https://t.me/mira_support_team) and ask to delete your memory. Support removes your profile, facts and private chat history.
 
-Mira is designed with **strict privacy boundaries**:
+## Privacy policy
 
-| Boundary | Rule |
-|----------|------|
-| Private → Group | **Never.** Your personal memory, preferences, and facts are never shared in group chats. |
-| Group → Private | **Never.** Group context doesn't leak into your 1-on-1 conversations. |
-| Group → Group | **Never.** Each group's memory is isolated. Mira doesn't carry context from one group to another. |
-| Amortization | Summaries are anonymized and scoped. No raw conversation data is retained long-term. |
-
-### What This Means in Practice
-
-- If you tell Mira in a private chat that you're allergic to shellfish, it will **never** mention that in a group chat when someone asks for restaurant recommendations.
-- If a group decides on a launch date, Mira will **not** bring that up in another group or in your private chat unless you ask.
-- Your communication style preferences (e.g., "I like short answers") only affect how Mira responds **to you**, not how it responds to others.
-
-## AI-Powered Recall
-
-Mira helps users stay on top of their Telegram:
-
-- **Surface missed updates** across chats and channels
-- **Instant retrieval** from personal and group conversation history
-- **AI-powered search** — ask in natural language, get precise results
-
-```
-What did John send me last week about the contract?
-Summarize what happened in this chat while I was away
-What are the open action items from today's discussion?
-```
-
-## Network Effects
-
-The more people use Mira together, the more valuable the network becomes.
-
-Anonymized, aggregated insights from group interactions create a **defensible social intelligence layer** — something no standalone AI app can replicate.
-
-<Info>
-  All aggregated insights are anonymized. Individual conversation data is never shared between users.
-</Info>
+How we store and handle your data is described in our [Privacy Policy](https://mira.tg/privacy) and [Terms of Use](https://mira.tg/terms-of-use).
