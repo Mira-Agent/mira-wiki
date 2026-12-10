@@ -29,4 +29,5 @@
 - Don't document beta features, features behind disabled flags, or internal tools.
 - Don't promise privacy that the product doesn't give. Link to [https://mira.tg/privacy](https://mira.tg/privacy) and [https://mira.tg/terms-of-use](https://mira.tg/terms-of-use).
 - Trading: say plainly that it uses real money and can lose the whole trade amount. Don't promise results.
-- Support contact: @mira_support_team.
+- Don't write bare @usernames in text. Name the bot and put the link in it: [Mira](https://t.me/mira), [Mira support](https://t.me/mira_support_team), [Wallet](https://t.me/wallet). Keep `@mira` only where the user must type it, for example a mention in a group.
+- Lay out lists of examples in `<Columns cols={2}>` with cards, not as one long text.

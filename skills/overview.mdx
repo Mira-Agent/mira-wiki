@@ -10,7 +10,7 @@ keywords:
   - "scheduled skill"
 ---
 
-Last updated: December 9, 2026
+Last updated: December 10, 2026
 
 A skill is a set of instructions Mira follows when you ask for it. If you often ask for the same thing in the same way, save it as a skill and run it with one command.
 
@@ -38,11 +38,28 @@ In your private chat, send the skill's command, like `/standup`. Your skills als
 
 Mira can also use a skill on her own when your request matches its description.
 
-In a group, send the command of your own skill. You don't need to mention Mira.
+## Use skills in a group
+
+Your skills work in any group where Mira is. Anyone in the group can use their own skills, they don't need to be an admin.
+
+- **Run your skill.** Send its command, like `/standup`. You don't need to mention Mira. Mira uses your skills, not the skills of other people in the group.
+- **Let Mira pick it.** Mention Mira or reply to her with a request. If it matches one of your skills, she uses it.
+- **Try someone else's skill once.** Send its one-time command, like `/skill_Ab3dE9xY`. Mira shows a card with **Launch** and **Cancel**. Only the person who sent the command can press them. See [Share skills](/skills/sharing-skills).
+- **Create a skill from the group.** Write "Mira, create a skill…". The skill is saved to your account, not to the group, and you can use it anywhere.
+
+A skill run in a group counts toward the usage limits of the person who ran it. If it creates an image or video, the tokens come from that person's balance.
+
+A share link like `t.me/mira?start=skill_…` always opens your private chat with Mira, even if you tap it in a group.
+
+<Tip>
+  Your skills appear in the group's command menu after you send any `/` command in that group once.
+</Tip>
 
 ## Put a skill on a schedule
 
 A skill can run by itself: "Run /news every weekday at 9:00". Mira asks for your time zone if she doesn't know it.
+
+If you set the schedule in a group, the skill posts its result in that group, in the same topic. It counts toward your limits. If you run out, Mira skips the post and tells you in your private chat.
 
 ## Change or delete a skill
 
