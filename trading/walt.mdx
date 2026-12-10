@@ -1,0 +1,143 @@
+---
+title: "Trade futures in Mira with Walt"
+sidebarTitle: "Trading with Walt"
+description: "Connect Walt to Mira, open and close futures trades by writing in chat, get daily trade signals and set your own leverage limit."
+keywords: ["Walt", "trading", "futures", "signals", "leverage", "stop loss", "take profit", "@wallet"]
+icon: "chart-line"
+---
+
+Last updated: December 10, 2026
+
+Mira can trade perpetual futures for you through Walt, the trading section of [Wallet](https://t.me/wallet) in Telegram. You write what you want in plain words. Mira prepares the trade, and you confirm it with a tap.
+
+## Before you start
+
+You need a Walt account in [Wallet](https://t.me/wallet). Mira trades on a separate trading sub-account of your Walt. She doesn't see your main Walt wallet and can't take money from it. You top up the sub-account yourself.
+
+Each market has its own minimum trade size.
+
+Walt trading isn't available in every region. If Walt refuses to connect and gives no reason, your region is the likely cause.
+
+Trading works only in your private chat with Mira. It doesn't work in groups, and Mira never shows your trades or balance in a group.
+
+## Connect Walt
+
+<Steps>
+  <Step title="Ask Mira to connect">
+    Send `/perps connect` in your chat with [Mira](https://t.me/mira), or just write "connect Walt". Mira sends a button.
+  </Step>
+  <Step title="Approve Mira in Walt">
+    Tap the button. Walt opens. Approve Mira as your trading agent.
+  </Step>
+  <Step title="Go back to the chat">
+    Mira notices the approval by herself. If she doesn't, tap **I approved**. The link works for 14 minutes. If it expires, ask for a new one.
+  </Step>
+</Steps>
+
+You can also start in Walt: on the main screen, tap **Connect AI agent** and choose Mira.
+
+To top up the trading sub-account, send `/perps deposit`. Walt opens on the top-up screen.
+
+## Trade in chat
+
+Write what you want to do. For example:
+
+- "Long BTC for $10 at 5x"
+- "Short ETH for $20, stop loss 3% above entry"
+- "Close my SOL position"
+- "Move my BTC take profit to 72,000"
+- "Show my positions"
+
+Before any trade from chat, Mira shows a preview with the market, direction, amount, leverage and Walt's fee. Nothing happens until you tap **Confirm**. The preview expires after 5 minutes.
+
+What you can do in chat:
+
+- open a long or short position;
+- close a position;
+- set a stop loss and take profit, as a price or a percent, and move them later;
+- add or remove margin;
+- check your balance, positions, orders and trade history;
+- see which markets you can trade and their details.
+
+You can trade what Walt lists: crypto, and also stocks, commodities, indices and currencies. Ask Mira "what can I trade?" to see the list.
+
+Some things don't work yet:
+
+- changing the leverage of an open position;
+- limit orders and stop-entry orders;
+- cancelling or editing an order after it's placed;
+- trailing stops;
+- adding to an open position or closing only part of it.
+
+## Trade signals
+
+A signal is a market where the TradingView technical ratings on the 4-hour chart all point the same way. Mira sends a card with up to three such markets, each with a **Long** or **Short** button. If there's no good market, the card says so.
+
+When signals come:
+
+- a morning card in the late morning, your time;
+- an evening card before the US stock market opens, only when there is a strong signal;
+- any time you send `/signal` or ask "what should I trade?".
+
+Sometimes Mira also writes when a recent signal worked out.
+
+### How the signal buttons work
+
+<Steps>
+  <Step title="Pick a direction">
+    Tap **Long** or **Short** on the card. Mira opens a screen where you choose the amount.
+  </Step>
+  <Step title="Choose the amount">
+    The screen starts at your whole free balance. Use **−**, **+**, **Min** and **Max** to change it.
+  </Step>
+  <Step title="Open the trade">
+    Tap **Open the trade**. The order goes to Walt right away, with no extra confirmation. The result comes in a separate message.
+  </Step>
+</Steps>
+
+A signal trade comes with a stop loss and a take profit already set. It uses high leverage by default, so set your own leverage limit first (see below). If the price has moved more than 3% since the signal, Mira doesn't open the trade.
+
+### Change or turn off signals
+
+Tell Mira in the chat. For example:
+
+- "Send signals less often"
+- "Only strong signals"
+- "Signals once a week"
+- "Turn off signals"
+- "Don't suggest trades to me"
+
+## Leverage and risk
+
+Set your own leverage limit by writing it in the chat, for example "never use more than 3x". Mira remembers it. Trades she suggests and signal trades stay at or below your limit. If you ask for higher leverage yourself, Mira opens the trade as you asked and notes that it's above your limit.
+
+Each market has its own maximum leverage. Your own limit can be up to 50x.
+
+On a single trade you can lose at most the money you put into it. Mira warns you in the preview when:
+
+- liquidation is close and an ordinary daily move could wipe out the trade;
+- the trade uses all the free money on your account;
+- you asked to "buy" a coin, but the trade is a leveraged futures position. Mira offers the same trade without leverage.
+
+## Fees and withdrawals
+
+Mira doesn't charge anything for trades, and trading works on any Mira plan. Walt charges its own fee on each trade. You see it in the preview before you confirm.
+
+You withdraw money in Walt. Send `/perps withdraw` to open the right screen. Mira can't withdraw your money.
+
+## Disconnect Walt
+
+Open Walt, go to the trading agents section, choose Mira and revoke access. Your open positions stay open and your money stays in your Walt account. To connect again later, send `/perps connect`.
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `/perps` | Balance and open positions |
+| `/perps connect` | Connect Walt |
+| `/perps deposit` | Open the top-up screen in Walt |
+| `/perps withdraw` | Open the withdrawal screen in Walt |
+| `/perps disconnect` | How to disconnect Mira in Walt |
+| `/signal` | Get a signal card now |
+
+For questions about how Walt works inside, such as order execution or licences, contact Walt support.

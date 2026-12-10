@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mira AI",
+  "name": "Mira",
   "url": "https://wiki.mira.tg",
   "colors": {
     "primary": "#7C3AED",
@@ -18,15 +18,20 @@
             "group": "Getting Started",
             "pages": [
               "index",
-              "quickstart"
+              "quickstart",
+              "plans-and-tokens"
             ]
           },
           {
-            "group": "Mira Core",
+            "group": "Your data",
             "pages": [
-              "core/agentic-infrastructure",
-              "core/private-mode",
               "core/memory"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "help/faq"
             ]
           }
         ]
@@ -41,7 +46,7 @@
             ]
           },
           {
-            "group": "Content Generation",
+            "group": "Create",
             "pages": [
               "features/images",
               "features/video",
@@ -53,7 +58,7 @@
             "pages": [
               "features/reminders",
               "features/mira-daily",
-              "features/anonymous-questions"
+              "features/secretary"
             ]
           }
         ]
@@ -65,7 +70,6 @@
             "group": "Groups",
             "pages": [
               "group-chats/overview",
-              "group-chats/moderation",
               "group-chats/topics"
             ]
           }
@@ -78,70 +82,42 @@
             "group": "Skills",
             "pages": [
               "skills/overview",
-              "skills/creating-skills",
               "skills/sharing-skills"
             ]
           }
         ]
       },
       {
-        "tab": "Tools",
+        "tab": "Apps",
         "groups": [
           {
             "group": "Integrations",
             "pages": [
               "tools/overview",
-              "tools/gmail",
-              "tools/google-calendar",
-              "tools/notion",
-              "tools/github",
-              "tools/linear",
-              "tools/figma",
-              "tools/canva",
-              "tools/slack",
-              "tools/linkedin"
+              "tools/automations",
+              "tools/mcp-servers"
             ]
           }
         ]
       },
       {
-        "tab": "Use Cases",
+        "tab": "Ideas",
         "groups": [
           {
-            "group": "By Role",
+            "group": "Ideas",
             "pages": [
-              "use-cases/for-pms",
-              "use-cases/for-developers",
-              "use-cases/for-creators",
-              "use-cases/for-designers"
-            ]
-          },
-          {
-            "group": "Tips",
-            "pages": [
-              "use-cases/life-hacks"
+              "use-cases/ideas"
             ]
           }
         ]
       },
       {
-        "tab": "Agentic Wallet",
+        "tab": "Trading",
         "groups": [
           {
-            "group": "Wallet",
+            "group": "Walt",
             "pages": [
-              "wallet/overview"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "API Reference",
-        "groups": [
-          {
-            "group": "API",
-            "pages": [
-              "api-reference/overview"
+              "trading/walt"
             ]
           }
         ]
@@ -153,11 +129,6 @@
           "anchor": "Telegram",
           "href": "https://t.me/mira",
           "icon": "paper-plane"
-        },
-        {
-          "anchor": "GitHub",
-          "href": "https://github.com/Mira-Agent/mira-wiki",
-          "icon": "github"
         }
       ]
     }
@@ -181,7 +152,197 @@
   },
   "footer": {
     "socials": {
-      "github": "https://github.com/Mira-Agent/mira-wiki"
+      "telegram": "https://t.me/mira"
+    },
+    "links": [
+      {
+        "header": "Mira",
+        "items": [
+          {
+            "label": "Open Mira in Telegram",
+            "href": "https://t.me/mira"
+          },
+          {
+            "label": "Support",
+            "href": "https://t.me/mira_support_team"
+          }
+        ]
+      },
+      {
+        "header": "Legal",
+        "items": [
+          {
+            "label": "Privacy Policy",
+            "href": "https://mira.tg/privacy"
+          },
+          {
+            "label": "Terms of Use",
+            "href": "https://mira.tg/terms-of-use"
+          }
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/core/private-mode",
+      "destination": "/core/memory"
+    },
+    {
+      "source": "/core/social-memory",
+      "destination": "/core/memory"
+    },
+    {
+      "source": "/features/memory",
+      "destination": "/core/memory"
+    },
+    {
+      "source": "/core/agentic-infrastructure",
+      "destination": "/"
+    },
+    {
+      "source": "/product/features",
+      "destination": "/"
+    },
+    {
+      "source": "/product/for-who",
+      "destination": "/"
+    },
+    {
+      "source": "/features/anonymous-questions",
+      "destination": "/"
+    },
+    {
+      "source": "/features/chat",
+      "destination": "/features/chat-and-voice"
+    },
+    {
+      "source": "/features/voice",
+      "destination": "/features/chat-and-voice"
+    },
+    {
+      "source": "/features/integrations",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/features/wallet",
+      "destination": "/trading/walt"
+    },
+    {
+      "source": "/wallet/overview",
+      "destination": "/trading/walt"
+    },
+    {
+      "source": "/group-chats/moderation",
+      "destination": "/group-chats/overview"
+    },
+    {
+      "source": "/skills/creating-skills",
+      "destination": "/skills/overview"
+    },
+    {
+      "source": "/api-reference/overview",
+      "destination": "/"
+    },
+    {
+      "source": "/tools/gmail",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/google-calendar",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/notion",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/github",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/linear",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/figma",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/canva",
+      "destination": "/tools/mcp-servers"
+    },
+    {
+      "source": "/tools/slack",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/tools/linkedin",
+      "destination": "/tools/overview"
+    },
+    {
+      "source": "/use-cases/for-pms",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/use-cases/for-developers",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/use-cases/for-creators",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/use-cases/for-designers",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/use-cases/life-hacks",
+      "destination": "/use-cases/ideas"
+    },
+    {
+      "source": "/plans-and-credits",
+      "destination": "/plans-and-tokens"
     }
+  ],
+  "description": "Help center for Mira, an AI assistant inside Telegram. How to chat with Mira by text and voice, create images, videos, music and stickers, set reminders, use Mira in group chats, create skills, connect apps like Gmail and Notion, trade futures through Walt, and what Free, Mira Pro and Pro Max include.",
+  "seo": {
+    "metatags": {
+      "og:site_name": "Mira Help Center",
+      "og:locale": "en_US",
+      "og:type": "website",
+      "twitter:card": "summary_large_image"
+    },
+    "indexing": "navigable"
+  },
+  "errors": {
+    "404": {
+      "redirect": false,
+      "title": "Page not found",
+      "description": "This page doesn't exist anymore. Start from the [home page](/) or search the help center."
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "chatgpt",
+      "claude",
+      "perplexity"
+    ],
+    "display": "header"
+  },
+  "thumbnails": {
+    "preset": "headline",
+    "appearance": "dark"
+  },
+  "markdown": {
+    "instructions": [
+      "Mira is an AI assistant inside Telegram. Users open her at https://t.me/mira. No app install is needed.",
+      "The in-app currency is called tokens (🪙). Plans are paid in Telegram Stars (⭐). Plans are Free, Mira Pro and Mira Pro Max.",
+      "Prices and limits change. When you quote a price, say that the current price is shown in the bot with the /credits command.",
+      "Chatting does not cost tokens but counts toward daily, weekly and monthly usage limits shared by all chat models. Images, videos, songs and stickers cost tokens.",
+      "Pro is cancelled in the Mira mini-app, opened with the button at the bottom of the chat with Mira.",
+      "Support: https://t.me/mira_support_team."
+    ]
   }
 }

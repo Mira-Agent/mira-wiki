@@ -1,127 +1,78 @@
 ---
-title: "Group Chats"
-description: "Mira is the AI member who never sleeps — a true teammate in your Telegram groups"
+title: "Use Mira in Telegram group chats"
+sidebarTitle: "Mira in groups"
+description: "Add Mira to a Telegram group, learn when she answers and when she stays quiet, change her settings and see whose limits and tokens a request uses."
+keywords:
+  - "group chat"
+  - "add to group"
+  - "trigger word"
+  - "settings"
+  - "channel comments"
+  - "reset group"
 ---
 
-# Group Chats
+Last updated: December 10, 2026
 
-Mira in a group chat is not a bot that sits in the corner. She's a **participant** — aware of context, remembering decisions, surfacing insights, and jumping in when needed.
+Mira can join your Telegram group and help everyone in it: answer questions, look things up, create images, run polls and summarise the day. This page covers how to add her, when she answers and how to set her up.
 
-Add Mira to any Telegram group and she becomes your team's digital colleague.
+## Add Mira to a group
 
-## Why Mira in groups
+Open [Mira](https://t.me/mira), tap her name and choose **Add to Group**. She doesn't need admin rights to chat. Some features need extra rights:
 
-- **Always online** — no sleep, no sick days, no timezone issues
-- **Contextual memory** — remembers what was discussed, decided, and delegated
-- **Proactive** — surfaces missed updates, summarizes long threads, answers questions
-- **Private by design** — your personal memory never leaks into groups, and group context stays in the group
+| Feature | Right Mira needs |
+| --- | --- |
+| Create and rename topics | Manage topics |
+| Delete topics | Delete messages |
 
-## Use cases by group type
+After she joins, Mira sends a short welcome and asks what kind of chat this is: friends and family, business or community. This helps her pick the right tone.
 
-### Work & startup chats
+Mira works in groups and supergroups with up to 30,000 members. She can't work inside a channel itself. If your channel has a discussion group and Mira is in it, she can reply under new posts as the first comment, up to 10 times a day.
 
-<CardGroup cols={2}>
-  <Card title="Meeting summaries" icon="clipboard">
-    Missed a 200-message discussion? Ask Mira to summarize what happened.
-  </Card>
-  <Card title="Decision tracking" icon="check-circle">
-    "What did we decide about the launch date?" — Mira remembers.
-  </Card>
-  <Card title="Task delegation" icon="users">
-    Assign action items and Mira will track who said what.
-  </Card>
-  <Card title="Code review" icon="code">
-    Paste code snippets and get instant feedback in the group.
-  </Card>
-  <Card title="Research on demand" icon="search">
-    "Mira, what are the latest trends in AI agents?" — instant briefing.
-  </Card>
-  <Card title="Document analysis" icon="file-text">
-    Send a PDF and Mira will extract key points for the team.
-  </Card>
-</CardGroup>
+## When Mira answers
 
-### Business & community chats
+Mira answers when someone:
 
-<CardGroup cols={2}>
-  <Card title="Customer support" icon="headphones">
-    Mira answers common questions 24/7, freeing your team for complex cases.
-  </Card>
-  <Card title="Onboarding" icon="rocket">
-    New members? Mira greets them, explains rules, and answers FAQs.
-  </Card>
-  <Card title="Content creation" icon="image">
-    Generate images, write posts, create marketing materials together.
-  </Card>
-  <Card title="Polls & feedback" icon="bar-chart">
-    Ask Mira to create polls or summarize community sentiment.
-  </Card>
-  <Card title="Moderation" icon="shield">
-    Auto-delete spam, warn about rule violations, keep the chat clean.
-  </Card>
-  <Card title="Event planning" icon="calendar">
-    Coordinate meetups, set reminders, track RSVPs.
-  </Card>
-</CardGroup>
+- mentions her: `@mira what's the weather in Lisbon?`;
+- replies to one of her messages;
+- writes her name, "Mira", anywhere in the message;
+- sends a skill command like `/summary`.
 
-### Personal & friend chats
+In all other cases she stays quiet, but she reads the conversation so she knows the context when someone asks her.
 
-<CardGroup cols={2}>
-  <Card title="Travel planning" icon="plane">
-    "Mira, find us a hotel in Barcelona under €100/night" — group trip research.
-  </Card>
-  <Card title="Restaurant picks" icon="utensils">
-    Debating where to eat? Mira finds options based on everyone's preferences.
-  </Card>
-  <Card title="Game night" icon="gamepad">
-    Trivia, word games, riddles — Mira runs the game.
-  </Card>
-  <Card title="Photo fun" icon="camera">
-    Generate memes, edit group photos, create AI avatars.
-  </Card>
-  <Card title="Shared reminders" icon="bell">
-    "Remind everyone on Friday at 6pm about the dinner."
-  </Card>
-  <Card title="Music & vibes" icon="music">
-    Generate a playlist for the road trip or party.
-  </Card>
-</CardGroup>
+<Note>
+  Everyone in the group can talk to Mira, but each person needs to start Mira in a private chat first. Without that, Mira answers only their first 5 requests and then asks them to open a private chat with her.
+</Note>
 
-## Topics & threads
+## Settings
 
-In groups with topics enabled, Mira works inside individual threads:
+Send `/settings` in the group to see Mira's current personality, trigger words, language and chat type. To change something, just ask her:
 
-- Each topic gets its own context — Mira doesn't mix threads
-- Create a topic like "💡 Ideas" or "📋 Tasks" and Mira will participate there
-- Ask Mira to summarize a specific topic: *"Summarize what happened in the Ideas thread"*
+- "Mira, answer in English"
+- "Mira, be short and a bit funny"
+- "Mira, add trigger word Bob"
+- "Mira, remove trigger word Mira"
 
-## Getting started
+Anyone can change the language. Only group admins and the person who added Mira can change her personality and trigger words.
 
-1. **Add Mira to your group** — [add to group](https://t.me/mira?startgroup=1&admin=invite_users+manage_topics) or search @mira in group members
-2. **Give admin rights** — invite users + manage topics (recommended)
-3. **Start talking** — Mira will introduce herself and join the conversation
+## Whose limits and tokens are used
 
-<Tip>Mention @mira or reply to her messages to get her attention in busy groups.</Tip>
+Adding Mira to a group is free. Each request counts toward the usage limits of the person who asked. If someone asks for an image, video or song, the tokens come from their balance.
 
-## Privacy boundaries
+Replies under channel posts count toward the limits of the person who added Mira.
 
-<Warning>
-  Mira **never** shares your private conversations or personal memory in group chats. Group memory is scoped to the group — it doesn't leak into other groups or your 1-on-1 chat.
-</Warning>
+If someone in the group runs out of their limit, Mira tells them in the group when they ask. If a scheduled skill or reminder in the group can't run because its owner is out of limit, Mira skips it and tells the owner in a private message, once a day.
 
-Each group is an isolated context:
+## Your privacy in groups
 
-- **Private → Group**: Never. Your personal facts stay private.
-- **Group → Private**: Never. Group discussions don't appear in your DMs.
-- **Group → Group**: Never. Each group's memory is separate.
+In a group, Mira sees only the details you've made public. What she learns about you in a group is saved to your memory. See [Memory and privacy](/core/memory) for details.
 
-## Try it
+## Reset Mira in a group
 
-Add Mira to a group and try:
+A group admin can send `/reset_group`. It clears Mira's history, summary and notes for the current topic and turns off the daily summary. People's personal memory stays.
 
-```
-@Mira, summarize what happened while I was away
-@Mira, what were the action items from today's discussion?
-@Mira, generate a logo for our project
-@Mira, remind everyone about the meeting tomorrow at 3pm
-```
+## What Mira can't do in groups
+
+- Moderate: she can't delete messages, ban, mute or pin.
+- Show anyone's balance or take payments.
+- Connect apps like Gmail or Notion. Do that in your private chat, then use them in the group.
+- Trade with Walt.

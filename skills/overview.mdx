@@ -1,106 +1,70 @@
 ---
-title: "Skills"
-description: "Teach Mira new behaviors — custom skills that automate your recurring workflows"
+title: "Create your own skills for Mira"
+sidebarTitle: "Skills"
+description: "Save instructions you repeat as a Mira skill with its own command, run it in private chats and groups, put it on a schedule and manage your skills."
+keywords:
+  - "skills"
+  - "custom commands"
+  - "instructions"
+  - "slash command"
+  - "scheduled skill"
 ---
 
-# Skills
+Last updated: December 10, 2026
 
-Skills are custom behaviors you can create for Mira. Instead of repeating the same instructions over and over, you define a skill once — and Mira follows it every time.
+A skill is a set of instructions Mira follows when you ask for it. If you often ask for the same thing in the same way, save it as a skill and run it with one command.
 
-Think of skills as **programmable shortcuts** for your most common workflows.
+For example, a skill `/standup` can turn your notes into a team update in a fixed format. A skill `/fitness` can plan your workout for today based on what you did yesterday.
 
-## What is a skill?
+## Create a skill
 
-A skill is a set of instructions that tells Mira how to respond in specific situations. When activated, Mira follows those instructions instead of her default behavior.
+Write "create a skill" and describe what it should do. Mira asks what she needs and sets it up. You can also start from the mini-app.
 
-For example:
-- A **"Daily Standup"** skill that summarizes your calendar and tasks every morning
-- A **"Code Reviewer"** skill that always checks for security issues and performance
-- A **"Content Writer"** skill that writes in your brand voice
+A skill has:
 
-## How to create a skill
+- a command, like `/standup`: 2 to 32 characters, lowercase letters, digits and `_`, starting with a letter;
+- a name, up to 50 characters;
+- a short description, up to 250 characters;
+- instructions, up to 12,000 characters;
+- a category;
+- the apps it needs, if any, like Gmail or Notion;
+- a schedule, if it should run by itself.
 
-Just tell Mira what you want:
+You can have up to 64 active skills. Skills are free to create on every plan.
 
-```
-Create a skill called "Morning Briefing" that:
-- Summarizes my calendar for today
-- Lists open tasks from Linear
-- Gives me a motivational quote
-- Sends it as a concise bullet list
-```
+## Run a skill
 
-Mira will generate the skill, show you a preview, and activate it. You can also use the `/skill_creator` command.
+In your private chat, send the skill's command, like `/standup`. Your skills also appear in the command menu.
 
-## Managing skills
+Mira can also use a skill on her own when your request matches its description.
 
-```
-List my skills
-Edit the "Morning Briefing" skill
-Delete the "Code Reviewer" skill
-```
+## Use skills in a group
 
-## Sharing skills
+Your skills work in any group where Mira is. Anyone in the group can use their own skills, they don't need to be an admin.
 
-Share your skills with others via a link:
+- **Run your skill.** Send its command, like `/standup`. You don't need to mention Mira. Mira uses your skills, not the skills of other people in the group.
+- **Let Mira pick it.** Mention Mira or reply to her with a request. If it matches one of your skills, she uses it.
+- **Try someone else's skill once.** Send its one-time command, like `/skill_Ab3dE9xY`. Mira shows a card with **Launch** and **Cancel**. Only the person who sent the command can press them. See [Share skills](/skills/sharing-skills).
+- **Create a skill from the group.** Write "Mira, create a skill…". The skill is saved to your account, not to the group, and you can use it anywhere.
 
-```
-Share my "Content Writer" skill
-```
+A skill run in a group counts toward the usage limits of the person who ran it. If it creates an image or video, the tokens come from that person's balance.
 
-Mira generates a `t.me` link. Anyone who opens it gets a preview and can install the skill with one tap.
+A share link like `t.me/mira?start=skill_…` always opens your private chat with Mira, even if you tap it in a group.
 
-## Skill examples by role
+<Tip>
+  Your skills appear in the group's command menu after you send any `/` command in that group once.
+</Tip>
 
-### Product Managers
+## Put a skill on a schedule
 
-| Skill | What it does |
-|-------|-------------|
-| **Sprint Review** | Summarizes completed tasks, blockers, and velocity from Linear/GitHub |
-| **PRD Writer** | Generates product requirement docs from a brief description |
-| **Competitor Watch** | Searches for news about specific competitors and summarizes changes |
-| **Meeting Notes** | Extracts action items, decisions, and owners from meeting transcripts |
+A skill can run by itself: "Run /news every weekday at 9:00". Mira asks for your time zone if she doesn't know it.
 
-### Developers
+If you set the schedule in a group, the skill posts its result in that group, in the same topic. It counts toward your limits. If you run out, Mira skips the post and tells you in your private chat.
 
-| Skill | What it does |
-|-------|-------------|
-| **Code Reviewer** | Reviews code for security, performance, and best practices |
-| **Bug Reporter** | Creates detailed GitHub issues from error descriptions |
-| **API Docs** | Generates API documentation from code snippets |
-| **Deploy Checker** | Checks Vercel deploy status and summarizes recent changes |
+## Change or delete a skill
 
-### Creators & Marketers
+Ask Mira: "Change /standup so it also lists blockers", "Turn off /fitness" or "Delete /news". You can also manage skills in the mini-app. Deleting a skill also stops its schedule.
 
-| Skill | What it does |
-|-------|-------------|
-| **Content Writer** | Writes posts in your brand voice for LinkedIn, Twitter, Instagram |
-| **Trend Spotter** | Finds trending topics in your niche and suggests content angles |
-| **Ad Copy** | Generates multiple ad variations for A/B testing |
-| **SEO Optimizer** | Rewrites content with target keywords naturally embedded |
+## Share a skill
 
-### Designers
-
-| Skill | What it does |
-|-------|-------------|
-| **Design Brief** | Extracts requirements from client messages into structured briefs |
-| **Color Palette** | Suggests color palettes based on mood, brand, or reference images |
-| **UX Reviewer** | Analyzes screenshots for usability issues and accessibility |
-| **Figma Sync** | Lists changes in Figma files and summarizes design updates |
-
-### Founders & Executives
-
-| Skill | What it does |
-|-------|-------------|
-| **Investor Update** | Drafts monthly investor updates from metrics and milestones |
-| **Decision Framework** | Applies structured decision-making (pros/cons, risks, impact) |
-| **Weekly Review** | Compares goals vs. results and identifies gaps |
-| **Email Prioritizer** | Categorizes emails by urgency and drafts quick replies |
-
-## Tips
-
-<Tip>Start simple — create a skill with 2-3 instructions, test it, then refine.</Tip>
-
-<Tip>Skills can use integrations! A skill can instruct Mira to check Gmail, create Linear tasks, or post on LinkedIn.</Tip>
-
-<Tip>The best skills are specific. Instead of "help me write," try "write LinkedIn posts in a casual, witty tone, max 150 words, always end with a question."</Tip>
+You can send a skill to friends or publish it in the catalog. See [Share skills](/skills/sharing-skills).
