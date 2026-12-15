@@ -186,7 +186,11 @@
               },
               {
                 "group": "Продуктивность",
-                "pages": []
+                "pages": [
+                  "ru/features/reminders",
+                  "ru/features/mira-daily",
+                  "ru/features/secretary"
+                ]
               }
             ]
           },
@@ -195,7 +199,10 @@
             "groups": [
               {
                 "group": "Группы",
-                "pages": []
+                "pages": [
+                  "ru/group-chats/overview",
+                  "ru/group-chats/topics"
+                ]
               }
             ]
           },
@@ -204,7 +211,9 @@
             "groups": [
               {
                 "group": "Скиллы",
-                "pages": []
+                "pages": [
+                  "ru/skills/overview"
+                ]
               }
             ]
           },
@@ -279,14 +288,16 @@
                 "group": "Crear",
                 "pages": [
                   "es/features/images",
-                  "es/features/video"
+                  "es/features/video",
+                  "es/features/music"
                 ]
               },
               {
                 "group": "Productividad",
                 "pages": [
                   "es/features/reminders",
-                  "es/features/mira-daily"
+                  "es/features/mira-daily",
+                  "es/features/secretary"
                 ]
               }
             ]
@@ -322,7 +333,8 @@
                 "group": "Integraciones",
                 "pages": [
                   "es/tools/overview",
-                  "es/tools/automations"
+                  "es/tools/automations",
+                  "es/tools/mcp-servers"
                 ]
               }
             ]
@@ -332,7 +344,9 @@
             "groups": [
               {
                 "group": "Ideas",
-                "pages": []
+                "pages": [
+                  "es/use-cases/ideas"
+                ]
               }
             ]
           },
