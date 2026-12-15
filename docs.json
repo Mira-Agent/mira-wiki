@@ -212,7 +212,8 @@
               {
                 "group": "Скиллы",
                 "pages": [
-                  "ru/skills/overview"
+                  "ru/skills/overview",
+                  "ru/skills/sharing-skills"
                 ]
               }
             ]
@@ -222,7 +223,11 @@
             "groups": [
               {
                 "group": "Интеграции",
-                "pages": []
+                "pages": [
+                  "ru/tools/overview",
+                  "ru/tools/automations",
+                  "ru/tools/mcp-servers"
+                ]
               }
             ]
           },
@@ -231,7 +236,9 @@
             "groups": [
               {
                 "group": "Идеи",
-                "pages": []
+                "pages": [
+                  "ru/use-cases/ideas"
+                ]
               }
             ]
           },
@@ -240,7 +247,9 @@
             "groups": [
               {
                 "group": "Walt",
-                "pages": []
+                "pages": [
+                  "ru/trading/walt"
+                ]
               }
             ]
           }
