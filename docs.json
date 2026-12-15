@@ -155,11 +155,15 @@
               },
               {
                 "group": "Ваши данные",
-                "pages": []
+                "pages": [
+                  "ru/core/memory"
+                ]
               },
               {
                 "group": "Помощь",
-                "pages": []
+                "pages": [
+                  "ru/help/faq"
+                ]
               }
             ]
           },
@@ -168,11 +172,17 @@
             "groups": [
               {
                 "group": "Общение",
-                "pages": []
+                "pages": [
+                  "ru/features/chat-and-voice"
+                ]
               },
               {
                 "group": "Создание",
-                "pages": []
+                "pages": [
+                  "ru/features/images",
+                  "ru/features/video",
+                  "ru/features/music"
+                ]
               },
               {
                 "group": "Продуктивность",
@@ -267,11 +277,15 @@
               },
               {
                 "group": "Crear",
-                "pages": []
+                "pages": [
+                  "es/features/images"
+                ]
               },
               {
                 "group": "Productividad",
-                "pages": []
+                "pages": [
+                  "es/features/reminders"
+                ]
               }
             ]
           },
@@ -280,7 +294,9 @@
             "groups": [
               {
                 "group": "Grupos",
-                "pages": []
+                "pages": [
+                  "es/group-chats/overview"
+                ]
               }
             ]
           },
@@ -289,7 +305,9 @@
             "groups": [
               {
                 "group": "Skills",
-                "pages": []
+                "pages": [
+                  "es/skills/overview"
+                ]
               }
             ]
           },
@@ -298,7 +316,9 @@
             "groups": [
               {
                 "group": "Integraciones",
-                "pages": []
+                "pages": [
+                  "es/tools/overview"
+                ]
               }
             ]
           },
