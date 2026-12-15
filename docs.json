@@ -278,13 +278,15 @@
               {
                 "group": "Crear",
                 "pages": [
-                  "es/features/images"
+                  "es/features/images",
+                  "es/features/video"
                 ]
               },
               {
                 "group": "Productividad",
                 "pages": [
-                  "es/features/reminders"
+                  "es/features/reminders",
+                  "es/features/mira-daily"
                 ]
               }
             ]
@@ -295,7 +297,8 @@
               {
                 "group": "Grupos",
                 "pages": [
-                  "es/group-chats/overview"
+                  "es/group-chats/overview",
+                  "es/group-chats/topics"
                 ]
               }
             ]
@@ -306,7 +309,8 @@
               {
                 "group": "Skills",
                 "pages": [
-                  "es/skills/overview"
+                  "es/skills/overview",
+                  "es/skills/sharing-skills"
                 ]
               }
             ]
@@ -317,7 +321,8 @@
               {
                 "group": "Integraciones",
                 "pages": [
-                  "es/tools/overview"
+                  "es/tools/overview",
+                  "es/tools/automations"
                 ]
               }
             ]
