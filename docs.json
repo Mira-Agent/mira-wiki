@@ -244,11 +244,15 @@
               },
               {
                 "group": "Tus datos",
-                "pages": []
+                "pages": [
+                  "es/core/memory"
+                ]
               },
               {
                 "group": "Ayuda",
-                "pages": []
+                "pages": [
+                  "es/help/faq"
+                ]
               }
             ]
           },
@@ -257,7 +261,9 @@
             "groups": [
               {
                 "group": "Comunicación",
-                "pages": []
+                "pages": [
+                  "es/features/chat-and-voice"
+                ]
               },
               {
                 "group": "Crear",
