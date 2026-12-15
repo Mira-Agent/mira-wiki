@@ -1,0 +1,160 @@
+---
+title: "Opera futuros en Mira con Walt"
+sidebarTitle: "Trading con Walt"
+description: "Conecta Walt a Mira, abre y cierra operaciones de futuros escribiendo en el chat, recibe señales de trading cada día y fija tu propio límite de apalancamiento."
+keywords:
+  - "Walt"
+  - "trading"
+  - "futuros"
+  - "señales"
+  - "apalancamiento"
+  - "stop loss"
+  - "take profit"
+  - "@wallet"
+icon: "chart-line"
+---
+
+Última actualización: 16 de diciembre de 2026
+
+Mira puede operar futuros perpetuos por ti a través de Walt, la sección de trading de [Wallet](https://t.me/wallet) en Telegram. Escribes lo que quieres con palabras normales. Mira prepara la operación y tú la confirmas con un toque.
+
+## Antes de empezar
+
+Necesitas una cuenta de Walt en [Wallet](https://t.me/wallet). Mira opera en una subcuenta de trading separada de tu Walt. No ve tu billetera principal de Walt y no puede sacar dinero de ella. Tú mismo recargas la subcuenta.
+
+Cada mercado tiene su propio tamaño mínimo de operación. Puedes empezar con poco: incluso \$5 bastan para probar.
+
+El trading de Walt no está disponible en todas las regiones. Si Walt se niega a conectarse y no da ningún motivo, lo más probable es que sea por tu región.
+
+El trading solo funciona en tu chat privado con Mira. No funciona en grupos, y Mira nunca muestra tus operaciones ni tu saldo en un grupo.
+
+## Conectar Walt
+
+<Steps>
+  <Step title="Pídele a Mira que lo conecte">
+    Envía `/perps connect` en tu chat con [Mira](https://t.me/mira), o simplemente escribe «conecta Walt». Mira te envía un botón.
+  </Step>
+  <Step title="Aprueba a Mira en Walt">
+    Pulsa el botón. Se abre Walt. Aprueba a Mira como tu agente de trading.
+  </Step>
+  <Step title="Vuelve al chat">
+    Mira detecta la aprobación por su cuenta. Si no lo hace, pulsa **I approved**. El enlace funciona durante 14 minutos. Si caduca, pide uno nuevo.
+  </Step>
+</Steps>
+
+También puedes empezar desde Walt: en la pantalla principal, pulsa **Connect AI agent** y elige Mira.
+
+Para recargar la subcuenta de trading, envía `/perps deposit`. Walt se abre en la pantalla de recarga.
+
+## Operar en el chat
+
+Escribe lo que quieres hacer. Por ejemplo:
+
+- «Long en BTC por \$10 con 5x»
+- «Short en ETH por \$20, stop loss 3 % por encima de la entrada»
+- «Cierra mi posición en SOL»
+- «Mueve mi take profit de BTC a 72 000»
+- «Muéstrame mis posiciones»
+
+Antes de cualquier operación desde el chat, Mira muestra una vista previa con el mercado, la dirección, el importe, el apalancamiento y la comisión de Walt. No pasa nada hasta que pulsas **Confirm**. La vista previa caduca a los 5 minutos. La vista previa del stop loss y el take profit muestra aproximadamente cuántos dólares ganarías o perderías, después de comisiones, si se activa cada uno.
+
+Qué puedes hacer en el chat:
+
+- abrir una posición larga o corta;
+- cerrar una posición;
+- fijar un stop loss y un take profit, como precio o como porcentaje, y moverlos después;
+- añadir o retirar margen;
+- consultar tu saldo, posiciones, órdenes e historial de operaciones. Pide «muéstrame todas mis operaciones» para ver una tabla de operaciones cerradas con el total. Incluye las operaciones hechas a través de Mira; las que hiciste solo en la app de Walt antes de conectar Mira no aparecen;
+- ver qué mercados puedes operar y sus detalles.
+
+Puedes operar lo que ofrece Walt: criptomonedas, y también acciones, materias primas, índices y divisas. Pregúntale a Mira «¿qué puedo operar?» para ver la lista.
+
+Algunas cosas todavía no funcionan:
+
+- cambiar el apalancamiento de una posición abierta;
+- órdenes límite y órdenes stop de entrada;
+- cancelar o editar una orden después de colocarla;
+- trailing stops;
+- ampliar una posición abierta o cerrar solo una parte.
+
+## Señales de trading
+
+Una señal es un mercado en el que las calificaciones técnicas de TradingView en el gráfico de 4 horas se inclinan hacia un lado: la calificación resumen apunta a compra o a venta y las medias móviles coinciden. Cuando las tres calificaciones apuntan al mismo lado, es una señal fuerte. Mira envía una tarjeta con hasta tres mercados, primero las señales fuertes, cada uno con un botón **Long** o **Short**. Si no hay ningún mercado bueno, la tarjeta lo dice. Una señal es una regla aplicada a datos del mercado, no un pronóstico ni una garantía.
+
+Cuándo llegan las señales:
+
+- una tarjeta de mañana, a media mañana en tu hora;
+- una tarjeta de tarde antes de que abra la bolsa de EE. UU., solo cuando hay una señal fuerte;
+- en cualquier momento en que envíes `/signal` o preguntes «¿qué debería operar?»;
+- cuando un mercado grande se mueve bruscamente, en los últimos 30 minutos o desde el cierre anterior. Para mercados más pequeños, esta tarjeta solo llega si operaste ese mercado en los últimos 30 días.
+
+A veces Mira también te escribe cuando una señal reciente salió bien.
+
+### Cómo funcionan los botones de las señales
+
+<Steps>
+  <Step title="Elige una dirección">
+    Pulsa **Long** o **Short** en la tarjeta. Mira abre una pantalla donde eliges el importe.
+  </Step>
+  <Step title="Elige el importe">
+    La pantalla empieza con todo tu saldo libre. Usa **−**, **\+**, **Min** y **Max** para cambiarlo.
+  </Step>
+  <Step title="Abre la operación">
+    Pulsa **Open the trade**. La orden va a Walt al momento, sin confirmación adicional. El resultado llega en un mensaje aparte.
+  </Step>
+</Steps>
+
+Una operación desde una señal viene con stop loss y take profit ya fijados. Usa un apalancamiento alto por defecto, así que primero fija tu propio límite de apalancamiento (ver más abajo). Si el precio se ha movido más de un 3 % desde la señal, Mira no abre la operación.
+
+### Cambiar o desactivar las señales
+
+Díselo a Mira en el chat. Por ejemplo:
+
+- «Envíame señales con menos frecuencia»
+- «Solo señales fuertes»
+- «Señales una vez por semana»
+- «Desactiva las señales»
+- «No me sugieras operaciones»
+
+Si desactivas las sugerencias de operaciones, Mira sigue respondiendo cuando le preguntas directamente qué operar.
+
+## Alertas de precio
+
+Pídeselo a Mira: «Avísame cuando BTC supere 100 000» o «Avísame si Tesla baja de 300». Cuando el precio cruza tu nivel, Mira te escribe una vez y la alerta se elimina. Con Walt conectado, una alerta sobre cualquier mercado que ofrece Walt, incluidas acciones, petróleo y divisas, sigue el precio de Walt. Sin Walt, las alertas solo funcionan para criptomonedas. Puedes tener hasta 10 alertas activas. Pide «muéstrame mis alertas» para verlas o eliminarlas.
+
+## Apalancamiento y riesgo
+
+Fija tu propio límite de apalancamiento escribiéndolo en el chat, por ejemplo «nunca uses más de 3x». Mira lo recuerda. Las operaciones que sugiere y las de las señales se quedan en tu límite o por debajo. Si tú mismo pides un apalancamiento mayor, Mira abre la operación como pediste y te indica que supera tu límite.
+
+Cada mercado tiene su propio apalancamiento máximo. Tu propio límite puede llegar a 50x.
+
+En una sola operación puedes perder como máximo el dinero que pusiste en ella. Mira te avisa en la vista previa cuando:
+
+- la liquidación está cerca y un movimiento diario normal podría liquidar la operación;
+- la operación usa todo el dinero libre de tu cuenta;
+- pediste «comprar» una moneda, pero la operación es una posición de futuros con apalancamiento. Mira te ofrece la misma operación sin apalancamiento.
+
+## Comisiones y retiros
+
+Mira no cobra nada por las operaciones, y el trading funciona en cualquier plan de Mira. Si no tienes suscripción, conectar Walt también desbloquea Mira Pro Lite (consulta [Planes y tokens](/es/plans-and-tokens)). Walt cobra su propia comisión en cada operación. La ves en la vista previa antes de confirmar.
+
+Pregúntale a Mira «¿cuánto serán la comisión y el funding por \$50 con 10x en BTC?» y te muestra la comisión de apertura y cierre, la tasa de financiación por hora y por día, y el precio de liquidación. Estas cifras se calculan, no se adivinan.
+
+El dinero lo retiras en Walt. Envía `/perps withdraw` para abrir la pantalla correcta. Mira no puede retirar tu dinero.
+
+## Desconectar Walt
+
+Abre Walt, ve a la sección de agentes de trading, elige Mira y revoca el acceso. Tus posiciones abiertas siguen abiertas y tu dinero se queda en tu cuenta de Walt. Para volver a conectarlo más adelante, envía `/perps connect`.
+
+## Comandos
+
+| Comando | Qué hace |
+| --- | --- |
+| `/perps` | Saldo y posiciones abiertas |
+| `/perps connect` | Conecta Walt |
+| `/perps deposit` | Abre la pantalla de recarga en Walt |
+| `/perps withdraw` | Abre la pantalla de retiro en Walt |
+| `/perps disconnect` | Cómo desconectar Mira en Walt |
+| `/signal` | Recibe ahora una tarjeta de señales |
+
+Para preguntas sobre el funcionamiento interno de Walt, como la ejecución de órdenes o las licencias, contacta con el soporte de Walt.

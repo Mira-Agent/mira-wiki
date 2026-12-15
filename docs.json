@@ -355,7 +355,9 @@
             "groups": [
               {
                 "group": "Walt",
-                "pages": []
+                "pages": [
+                  "es/trading/walt"
+                ]
               }
             ]
           }
