@@ -30,6 +30,7 @@
               {
                 "group": "Getting Started",
                 "pages": [
+                  "guide",
                   "index",
                   "quickstart",
                   "plans-and-tokens"
@@ -146,7 +147,10 @@
               {
                 "group": "Начало работы",
                 "pages": [
-                  "ru/index"
+                  "ru/guide",
+                  "ru/index",
+                  "ru/quickstart",
+                  "ru/plans-and-tokens"
                 ]
               },
               {
@@ -231,7 +235,11 @@
             "groups": [
               {
                 "group": "Primeros pasos",
-                "pages": []
+                "pages": [
+                  "es/guide",
+                  "es/index",
+                  "es/quickstart"
+                ]
               },
               {
                 "group": "Tus datos",
