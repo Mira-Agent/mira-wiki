@@ -10,119 +10,6 @@
   },
   "favicon": "/favicon.svg",
   "navigation": {
-    "tabs": [
-      {
-        "tab": "Overview",
-        "groups": [
-          {
-            "group": "Getting Started",
-            "pages": [
-              "index",
-              "quickstart",
-              "plans-and-tokens"
-            ]
-          },
-          {
-            "group": "Your data",
-            "pages": [
-              "core/memory"
-            ]
-          },
-          {
-            "group": "Help",
-            "pages": [
-              "help/faq"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Features",
-        "groups": [
-          {
-            "group": "Communication",
-            "pages": [
-              "features/chat-and-voice"
-            ]
-          },
-          {
-            "group": "Create",
-            "pages": [
-              "features/images",
-              "features/video",
-              "features/music"
-            ]
-          },
-          {
-            "group": "Productivity",
-            "pages": [
-              "features/reminders",
-              "features/mira-daily",
-              "features/secretary"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Group Chats",
-        "groups": [
-          {
-            "group": "Groups",
-            "pages": [
-              "group-chats/overview",
-              "group-chats/topics"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Skills",
-        "groups": [
-          {
-            "group": "Skills",
-            "pages": [
-              "skills/overview",
-              "skills/sharing-skills"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Apps",
-        "groups": [
-          {
-            "group": "Integrations",
-            "pages": [
-              "tools/overview",
-              "tools/automations",
-              "tools/mcp-servers"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Ideas",
-        "groups": [
-          {
-            "group": "Ideas",
-            "pages": [
-              "use-cases/ideas"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Trading",
-        "groups": [
-          {
-            "group": "Walt",
-            "pages": [
-              "trading/walt"
-            ]
-          }
-        ]
-      }
-    ],
     "global": {
       "anchors": [
         {
@@ -131,7 +18,294 @@
           "icon": "paper-plane"
         }
       ]
-    }
+    },
+    "languages": [
+      {
+        "language": "en",
+        "default": true,
+        "tabs": [
+          {
+            "tab": "Overview",
+            "groups": [
+              {
+                "group": "Getting Started",
+                "pages": [
+                  "index",
+                  "quickstart",
+                  "plans-and-tokens"
+                ]
+              },
+              {
+                "group": "Your data",
+                "pages": [
+                  "core/memory"
+                ]
+              },
+              {
+                "group": "Help",
+                "pages": [
+                  "help/faq"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Features",
+            "groups": [
+              {
+                "group": "Communication",
+                "pages": [
+                  "features/chat-and-voice"
+                ]
+              },
+              {
+                "group": "Create",
+                "pages": [
+                  "features/images",
+                  "features/video",
+                  "features/music"
+                ]
+              },
+              {
+                "group": "Productivity",
+                "pages": [
+                  "features/reminders",
+                  "features/mira-daily",
+                  "features/secretary"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Group Chats",
+            "groups": [
+              {
+                "group": "Groups",
+                "pages": [
+                  "group-chats/overview",
+                  "group-chats/topics"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Skills",
+            "groups": [
+              {
+                "group": "Skills",
+                "pages": [
+                  "skills/overview",
+                  "skills/sharing-skills"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Apps",
+            "groups": [
+              {
+                "group": "Integrations",
+                "pages": [
+                  "tools/overview",
+                  "tools/automations",
+                  "tools/mcp-servers"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Ideas",
+            "groups": [
+              {
+                "group": "Ideas",
+                "pages": [
+                  "use-cases/ideas"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Trading",
+            "groups": [
+              {
+                "group": "Walt",
+                "pages": [
+                  "trading/walt"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "language": "ru",
+        "tabs": [
+          {
+            "tab": "Обзор",
+            "groups": [
+              {
+                "group": "Начало работы",
+                "pages": []
+              },
+              {
+                "group": "Ваши данные",
+                "pages": []
+              },
+              {
+                "group": "Помощь",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Возможности",
+            "groups": [
+              {
+                "group": "Общение",
+                "pages": []
+              },
+              {
+                "group": "Создание",
+                "pages": []
+              },
+              {
+                "group": "Продуктивность",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Группы",
+            "groups": [
+              {
+                "group": "Группы",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Скиллы",
+            "groups": [
+              {
+                "group": "Скиллы",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Приложения",
+            "groups": [
+              {
+                "group": "Интеграции",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Идеи",
+            "groups": [
+              {
+                "group": "Идеи",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Трейдинг",
+            "groups": [
+              {
+                "group": "Walt",
+                "pages": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "language": "es",
+        "tabs": [
+          {
+            "tab": "Inicio",
+            "groups": [
+              {
+                "group": "Primeros pasos",
+                "pages": []
+              },
+              {
+                "group": "Tus datos",
+                "pages": []
+              },
+              {
+                "group": "Ayuda",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Funciones",
+            "groups": [
+              {
+                "group": "Comunicación",
+                "pages": []
+              },
+              {
+                "group": "Crear",
+                "pages": []
+              },
+              {
+                "group": "Productividad",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Grupos",
+            "groups": [
+              {
+                "group": "Grupos",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Skills",
+            "groups": [
+              {
+                "group": "Skills",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Apps",
+            "groups": [
+              {
+                "group": "Integraciones",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Ideas",
+            "groups": [
+              {
+                "group": "Ideas",
+                "pages": []
+              }
+            ]
+          },
+          {
+            "tab": "Trading",
+            "groups": [
+              {
+                "group": "Walt",
+                "pages": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
   },
   "logo": {
     "light": "/logo/light.png",
