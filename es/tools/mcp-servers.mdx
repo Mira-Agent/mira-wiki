@@ -1,0 +1,58 @@
+---
+title: "Conecta servidores MCP a Mira"
+sidebarTitle: "Servidores MCP"
+description: "Conecta un servidor MCP para darle a Mira nuevas herramientas, como Canva, Todoist o CoinGecko. Consulta los servidores verificados, los comandos y los límites."
+keywords:
+  - "MCP"
+  - "Model Context Protocol"
+  - "servidor MCP"
+  - "Canva"
+  - "Todoist"
+  - "CoinGecko"
+  - "herramientas"
+---
+
+Última actualización: 9 de diciembre de 2026
+
+Un servidor MCP es un servicio que le da nuevas herramientas a un asistente de IA. Conecta uno a Mira y podrá usar sus herramientas en tu chat.
+
+<Info>
+  Para conectar servidores MCP necesitas Mira Pro. Funciona en tu chat privado con Mira.
+</Info>
+
+## Conectar un servidor
+
+Pídeselo a Mira por su nombre: «Conecta Canva». O envía la dirección del servidor:
+
+```text
+/mcp add https://example.com/mcp
+```
+
+Mira muestra una tarjeta con la dirección. Si el servidor te pide iniciar sesión, Mira muestra un botón **Authorize**. Si necesita una clave de API, añádela después de la dirección: `/mcp add https://example.com/mcp TU_CLAVE`.
+
+Conecta solo servidores de confianza. Si no hemos revisado un servidor, Mira primero muestra una advertencia.
+
+## Servidores verificados
+
+Estos servidores los hemos revisado nosotros y se conectan por su nombre, sin advertencia:
+
+Airtable, Asana, Atlassian, Canva, Cloudflare Docs, CoinGecko, Context7, DeepWiki, Exa Search, Hugging Face, Kiwi.com, Linear, Microsoft Learn, Notion, Sentry, Stripe, Todoist, VkusVill.
+
+Para Gmail, Slack y otras aplicaciones de [Conectar aplicaciones](/es/tools/overview), usa la conexión normal.
+
+## Comandos
+
+| Comando | Qué hace |
+| --- | --- |
+| `/mcp add <dirección>` | Conecta un servidor |
+| `/mcp list` | Muestra tus servidores |
+| `/mcp remove <nombre>` | Quita un servidor |
+| `/mcp refresh <nombre>` | Recarga las herramientas del servidor |
+| `/mcp auth <nombre>` | Vuelve a iniciar sesión en el servidor |
+
+## Límites
+
+- Hasta 5 servidores.
+- Hasta 25 herramientas por servidor.
+- Solo direcciones `https`.
+- Si un servidor cambia sus herramientas, Mira lo desactiva hasta que lo vuelvas a conectar.
