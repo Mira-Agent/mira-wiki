@@ -6,7 +6,7 @@ keywords: ["Walt", "trading", "futures", "signals", "leverage", "stop loss", "ta
 icon: "chart-line"
 ---
 
-Last updated: December 10, 2026
+Last updated: December 16, 2026
 
 Mira can trade perpetual futures for you through Walt, the trading section of [Wallet](https://t.me/wallet) in Telegram. You write what you want in plain words. Mira prepares the trade, and you confirm it with a tap.
 
@@ -48,7 +48,7 @@ Write what you want to do. For example:
 - "Move my BTC take profit to 72,000"
 - "Show my positions"
 
-Before any trade from chat, Mira shows a preview with the market, direction, amount, leverage and Walt's fee. Nothing happens until you tap **Confirm**. The preview expires after 5 minutes.
+Before any trade from chat, Mira shows a preview with the market, direction, amount, leverage and Walt's fee. Nothing happens until you tap **Confirm**. The preview expires after 5 minutes. The stop loss and take profit preview shows roughly how many dollars you'd get or lose after fees if each one triggers.
 
 What you can do in chat:
 
@@ -56,7 +56,7 @@ What you can do in chat:
 - close a position;
 - set a stop loss and take profit, as a price or a percent, and move them later;
 - add or remove margin;
-- check your balance, positions, orders and trade history;
+- check your balance, positions, orders and trade history. Ask "show all my trades" for a table of closed trades with the total. It lists trades made through Mira; trades you made only in the Walt app before connecting Mira aren't in it;
 - see which markets you can trade and their details.
 
 You can trade what Walt lists: crypto, and also stocks, commodities, indices and currencies. Ask Mira "what can I trade?" to see the list.
@@ -71,13 +71,14 @@ Some things don't work yet:
 
 ## Trade signals
 
-A signal is a market where the TradingView technical ratings on the 4-hour chart all point the same way. Mira sends a card with up to three such markets, each with a **Long** or **Short** button. If there's no good market, the card says so.
+A signal is a market where TradingView's technical ratings on the 4-hour chart lean one way: the summary rating points to a buy or a sell and the moving averages agree. When all three ratings point the same way, it's a strong signal. Mira sends a card with up to three markets, strong signals first, each with a **Long** or **Short** button. If there's no good market, the card says so. A signal is a rule on market data, not a forecast and not a guarantee.
 
 When signals come:
 
 - a morning card in the late morning, your time;
 - an evening card before the US stock market opens, only when there is a strong signal;
-- any time you send `/signal` or ask "what should I trade?".
+- any time you send `/signal` or ask "what should I trade?";
+- when a big market moves sharply, in the last 30 minutes or since the previous close. For smaller markets this card comes only if you traded that market in the last 30 days.
 
 Sometimes Mira also writes when a recent signal worked out.
 
@@ -107,6 +108,12 @@ Tell Mira in the chat. For example:
 - "Turn off signals"
 - "Don't suggest trades to me"
 
+If you turn off trade suggestions, Mira still answers when you ask her directly what to trade.
+
+## Price alerts
+
+Ask Mira: "Tell me when BTC goes above 100,000" or "Alert me if Tesla drops below 300". When the price crosses your level, Mira writes to you once and the alert is removed. With Walt connected, an alert on any market Walt lists, including stocks, oil and currencies, follows Walt's price. Without Walt, alerts work for crypto only. You can have up to 10 active alerts. Ask "show my alerts" to see or delete them.
+
 ## Leverage and risk
 
 Set your own leverage limit by writing it in the chat, for example "never use more than 3x". Mira remembers it. Trades she suggests and signal trades stay at or below your limit. If you ask for higher leverage yourself, Mira opens the trade as you asked and notes that it's above your limit.
@@ -121,7 +128,9 @@ On a single trade you can lose at most the money you put into it. Mira warns you
 
 ## Fees and withdrawals
 
-Mira doesn't charge anything for trades, and trading works on any Mira plan. Walt charges its own fee on each trade. You see it in the preview before you confirm.
+Mira doesn't charge anything for trades, and trading works on any Mira plan. If you don't have a subscription, connecting Walt also unlocks Mira Pro Lite (see [Plans and tokens](/plans-and-tokens)). Walt charges its own fee on each trade. You see it in the preview before you confirm.
+
+Ask Mira "what will the fee and funding be for \$50 at 10x on BTC?" and she shows the fee for opening and closing, funding per hour and per day, and the liquidation price. These figures are calculated, not guessed.
 
 You withdraw money in Walt. Send `/perps withdraw` to open the right screen. Mira can't withdraw your money.
 

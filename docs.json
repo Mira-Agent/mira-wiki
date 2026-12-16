@@ -30,6 +30,7 @@
               {
                 "group": "Getting Started",
                 "pages": [
+                  "guide",
                   "index",
                   "quickstart",
                   "plans-and-tokens"
