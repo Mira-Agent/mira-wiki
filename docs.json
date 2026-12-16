@@ -187,7 +187,9 @@
               {
                 "group": "Продуктивность",
                 "pages": [
-                  "ru/features/reminders"
+                  "ru/features/reminders",
+                  "ru/features/mira-daily",
+                  "ru/features/secretary"
                 ]
               }
             ]
@@ -197,7 +199,10 @@
             "groups": [
               {
                 "group": "Группы",
-                "pages": []
+                "pages": [
+                  "ru/group-chats/overview",
+                  "ru/group-chats/topics"
+                ]
               }
             ]
           },
@@ -206,7 +211,10 @@
             "groups": [
               {
                 "group": "Скиллы",
-                "pages": []
+                "pages": [
+                  "ru/skills/overview",
+                  "ru/skills/sharing-skills"
+                ]
               }
             ]
           },
@@ -215,7 +223,11 @@
             "groups": [
               {
                 "group": "Интеграции",
-                "pages": []
+                "pages": [
+                  "ru/tools/overview",
+                  "ru/tools/automations",
+                  "ru/tools/mcp-servers"
+                ]
               }
             ]
           },
@@ -224,7 +236,9 @@
             "groups": [
               {
                 "group": "Идеи",
-                "pages": []
+                "pages": [
+                  "ru/use-cases/ideas"
+                ]
               }
             ]
           },
@@ -233,7 +247,9 @@
             "groups": [
               {
                 "group": "Walt",
-                "pages": []
+                "pages": [
+                  "ru/trading/walt"
+                ]
               }
             ]
           }
