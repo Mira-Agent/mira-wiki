@@ -146,15 +146,24 @@
             "groups": [
               {
                 "group": "Начало работы",
-                "pages": []
+                "pages": [
+                  "ru/guide",
+                  "ru/index",
+                  "ru/quickstart",
+                  "ru/plans-and-tokens"
+                ]
               },
               {
                 "group": "Ваши данные",
-                "pages": []
+                "pages": [
+                  "ru/core/memory"
+                ]
               },
               {
                 "group": "Помощь",
-                "pages": []
+                "pages": [
+                  "ru/help/faq"
+                ]
               }
             ]
           },
@@ -163,15 +172,23 @@
             "groups": [
               {
                 "group": "Общение",
-                "pages": []
+                "pages": [
+                  "ru/features/chat-and-voice"
+                ]
               },
               {
                 "group": "Создание",
-                "pages": []
+                "pages": [
+                  "ru/features/images",
+                  "ru/features/video",
+                  "ru/features/music"
+                ]
               },
               {
                 "group": "Продуктивность",
-                "pages": []
+                "pages": [
+                  "ru/features/reminders"
+                ]
               }
             ]
           },
