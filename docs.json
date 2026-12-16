@@ -304,7 +304,9 @@
               {
                 "group": "Productividad",
                 "pages": [
-                  "es/features/reminders"
+                  "es/features/reminders",
+                  "es/features/mira-daily",
+                  "es/features/secretary"
                 ]
               }
             ]
@@ -314,7 +316,10 @@
             "groups": [
               {
                 "group": "Grupos",
-                "pages": []
+                "pages": [
+                  "es/group-chats/overview",
+                  "es/group-chats/topics"
+                ]
               }
             ]
           },
@@ -323,7 +328,10 @@
             "groups": [
               {
                 "group": "Skills",
-                "pages": []
+                "pages": [
+                  "es/skills/overview",
+                  "es/skills/sharing-skills"
+                ]
               }
             ]
           },
@@ -332,7 +340,11 @@
             "groups": [
               {
                 "group": "Integraciones",
-                "pages": []
+                "pages": [
+                  "es/tools/overview",
+                  "es/tools/automations",
+                  "es/tools/mcp-servers"
+                ]
               }
             ]
           },
@@ -341,7 +353,9 @@
             "groups": [
               {
                 "group": "Ideas",
-                "pages": []
+                "pages": [
+                  "es/use-cases/ideas"
+                ]
               }
             ]
           },
@@ -350,7 +364,9 @@
             "groups": [
               {
                 "group": "Walt",
-                "pages": []
+                "pages": [
+                  "es/trading/walt"
+                ]
               }
             ]
           }
