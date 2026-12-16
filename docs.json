@@ -263,15 +263,24 @@
             "groups": [
               {
                 "group": "Primeros pasos",
-                "pages": []
+                "pages": [
+                  "es/guide",
+                  "es/index",
+                  "es/quickstart",
+                  "es/plans-and-tokens"
+                ]
               },
               {
                 "group": "Tus datos",
-                "pages": []
+                "pages": [
+                  "es/core/memory"
+                ]
               },
               {
                 "group": "Ayuda",
-                "pages": []
+                "pages": [
+                  "es/help/faq"
+                ]
               }
             ]
           },
@@ -280,15 +289,23 @@
             "groups": [
               {
                 "group": "Comunicación",
-                "pages": []
+                "pages": [
+                  "es/features/chat-and-voice"
+                ]
               },
               {
                 "group": "Crear",
-                "pages": []
+                "pages": [
+                  "es/features/images",
+                  "es/features/video",
+                  "es/features/music"
+                ]
               },
               {
                 "group": "Productividad",
-                "pages": []
+                "pages": [
+                  "es/features/reminders"
+                ]
               }
             ]
           },
